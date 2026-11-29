@@ -214,12 +214,12 @@ body.lang-es .en{display:none!important}
     <div>
       <div class="watch" aria-hidden="true">
         <div class="w-head" style="background:rgba(61,220,132,.18);color:var(--green)"><span class="es">MANTÉN</span><span class="en">HOLD</span></div>
-        <div class="w-main"><div class="w-val" style="font-size:54px;color:var(--orange)">238<span style="font-size:15px"> W</span></div><div class="w-lab"><span class="es">POTENCIA</span><span class="en">POWER</span></div></div>
+        <div class="w-main"><div class="w-val" style="font-size:54px;color:var(--yellow)">238<span style="font-size:15px"> W</span></div><div class="w-lab"><span class="es">POTENCIA</span><span class="en">POWER</span></div></div>
         <div class="w-row">
           <div class="w-main"><div class="w-val" style="font-size:26px;color:var(--cyan)">4:52</div><div class="w-lab"><span class="es">RITMO</span><span class="en">PACE</span></div></div>
           <div class="w-main"><div class="w-val" style="font-size:26px;color:var(--red)">156</div><div class="w-lab"><span class="es">FC</span><span class="en">HR</span></div></div>
         </div>
-        <div class="w-ctx"><span style="color:var(--purple)">12.4</span><span style="color:var(--green)">+214</span><span style="color:var(--blue)">58:10</span></div>
+        <div class="w-ctx"><span style="color:var(--orange)">12.4</span><span style="color:var(--green)">+214</span><span style="color:var(--blue)">58:10</span></div>
       </div>
     </div>
   </div>
@@ -342,17 +342,17 @@ body.lang-es .en{display:none!important}
     <p class="sub en">Several times per second, the watch combines its own sensors and, if you have one, a Stryd pod on your shoe.</p>
     <div class="grid g4">
       <div class="card"><div class="ico">🛰️</div><h3>GPS</h3>
-        <p class="es">Posición, distancia y velocidad. Se combina con Stryd para que el ritmo no salte bajo árboles o entre edificios.</p>
-        <p class="en">Position, distance and speed. Combined with Stryd so your pace doesn't jump under trees or between buildings.</p></div>
+        <p class="es">Posición, distancia y velocidad. Se combina con Stryd para que el ritmo no salte bajo árboles o entre edificios. En pantalla, el ritmo, el GAP y la velocidad son el promedio de los últimos 5 segundos.</p>
+        <p class="en">Position, distance and speed. Combined with Stryd so your pace doesn't jump under trees or between buildings. On screen, pace, GAP and speed are the average of the last 5 seconds.</p></div>
       <div class="card"><div class="ico">❤️</div><h3><span class="es">Pulso</span><span class="en">Heart rate</span></h3>
         <p class="es">Frecuencia cardíaca y tus zonas personales, calculadas con tu FC en reposo y tu FC máxima.</p>
         <p class="en">Heart rate and your personal zones, based on your resting and maximum heart rate.</p></div>
       <div class="card"><div class="ico">⚡</div><h3><span class="es">Potencia</span><span class="en">Power</span></h3>
-        <p class="es">Los vatios que produces. Es la medida de esfuerzo más inmediata: no se retrasa como el pulso.</p>
-        <p class="en">The watts you produce. It's the most immediate measure of effort: it doesn't lag like heart rate.</p></div>
+        <p class="es">Los vatios que produces. Es la medida de esfuerzo más inmediata: no se retrasa como el pulso. Con tu Critical Power se arman tus zonas de potencia.</p>
+        <p class="en">The watts you produce. It's the most immediate measure of effort: it doesn't lag like heart rate. Your Critical Power sets your power zones.</p></div>
       <div class="card"><div class="ico">🦶</div><h3><span class="es">Forma de correr</span><span class="en">Running form</span></h3>
-        <p class="es">Cadencia, largo de zancada, tiempo de contacto con el suelo y oscilación vertical.</p>
-        <p class="en">Cadence, stride length, ground contact time and vertical oscillation.</p></div>
+        <p class="es">Cadencia, largo de zancada (un paso, como en Apple Watch, Garmin o Strava), tiempo de contacto con el suelo y oscilación vertical.</p>
+        <p class="en">Cadence, stride length (one step, as on Apple Watch, Garmin or Strava), ground contact time and vertical oscillation.</p></div>
       <div class="card"><div class="ico">🏔️</div><h3><span class="es">Altitud y pendiente</span><span class="en">Altitude and gradient</span></h3>
         <p class="es">Barómetro calibrado con GPS: desnivel acumulado y pendiente en cada momento.</p>
         <p class="en">Barometer calibrated with GPS: total climbing and the gradient at every moment.</p></div>
@@ -388,7 +388,7 @@ body.lang-es .en{display:none!important}
             <div class="w-main"><div class="w-val" id="wL" style="font-size:24px">—</div><div class="w-lab" id="wLl">—</div></div>
             <div class="w-main"><div class="w-val" id="wR" style="font-size:24px">—</div><div class="w-lab" id="wRl">—</div></div>
           </div>
-          <div class="w-ctx"><span style="color:var(--purple)">8.42</span><span style="color:var(--green)">+312</span><span style="color:var(--blue)">42:10</span></div>
+          <div class="w-ctx"><span style="color:var(--orange)">8.42</span><span style="color:var(--green)">+312</span><span style="color:var(--blue)">42:10</span></div>
         </div>
         <p class="why" id="wWhy" style="text-align:center"></p>
       </div>
@@ -436,8 +436,11 @@ body.lang-es .en{display:none!important}
         <p class="es">De 30 minutos a 24 horas, en pasos de 15 minutos. Es una meta de referencia: queda guardada con la carrera y el análisis con IA la toma en cuenta. No se combina con una ruta GPX ni con Darlo todo.</p>
         <p class="en">From 30 minutes to 24 hours, in 15-minute steps. It's a reference target: it's saved with the run and the AI analysis takes it into account. It can't be combined with a GPX route or All out.</p></div>
       <div class="card"><div class="ico">❤️</div><h3><span class="es">Zona de pulso</span><span class="en">Heart rate zone</span></h3>
-        <p class="es">De Z1 a Z5, calculadas con tu pulso en reposo y tu pulso máximo. Al partir te dice el rango; después avisa sólo si te mantienes fuera de la zona más de un minuto, con al menos 4 minutos entre avisos. Mientras tanto la pantalla muestra tu pulso. No se combina con Darlo todo.</p>
-        <p class="en">From Z1 to Z5, based on your resting and maximum heart rate. At the start it tells you the range; after that it only speaks up if you stay outside the zone for more than a minute, with at least 4 minutes between alerts. Meanwhile the screen shows your heart rate. It can't be combined with All out.</p></div>
+        <p class="es">De Z1 a Z5, calculadas con tu pulso en reposo y tu pulso máximo. Eliges una zona o dos seguidas (por ejemplo Z2–Z3, nunca Z2–Z4). Al partir te dice el rango; después avisa sólo si te mantienes fuera más de un minuto, con al menos 4 minutos entre avisos. La pantalla muestra tu pulso al centro y se tiñe de azul o rojo si estás bajo o sobre la zona. No se combina con Darlo todo ni con la zona de potencia.</p>
+        <p class="en">From Z1 to Z5, based on your resting and maximum heart rate. Pick one zone or two next to each other (for example Z2–Z3, never Z2–Z4). At the start it tells you the range; after that it only speaks up if you stay outside it for more than a minute, with at least 4 minutes between alerts. The screen shows your heart rate in the center and turns blue or red if you're below or above the zone. It can't be combined with All out or a power zone.</p></div>
+      <div class="card"><div class="ico">⚡</div><h3><span class="es">Zona de potencia</span><span class="en">Power zone</span></h3>
+        <p class="es">De Z1 a Z5 sobre tu Critical Power (CP), con el modelo de STRYD: Z1 65–80 %, Z2 80–90 %, Z3 90–100 %, Z4 100–115 % y Z5 115–130 %. El CP es el que RaceCoach calcula con tus carreras o, si aún no hay, el de STRYD que ingresas en el iPhone; sin CP la opción queda deshabilitada. Igual que con el pulso, eliges una zona o dos seguidas y el reloj muestra el rango en watts. Como la potencia salta mucho, se compara su promedio de 20 segundos. No se combina con Darlo todo ni con la zona de pulso.</p>
+        <p class="en">From Z1 to Z5 over your Critical Power (CP), using the STRYD model: Z1 65–80%, Z2 80–90%, Z3 90–100%, Z4 100–115% and Z5 115–130%. The CP is the one RaceCoach estimates from your runs or, if there isn't one yet, the STRYD CP you enter on the iPhone; without a CP the option is disabled. As with heart rate, you pick one zone or two next to each other, and the watch shows the range in watts. Since power jumps around, its 20-second average is what gets compared. It can't be combined with All out or a heart rate zone.</p></div>
       <div class="card"><div class="ico">🗺️</div><h3><span class="es">Ruta GPX</span><span class="en">GPX route</span></h3>
         <p class="es">Eliges una de las rutas que enviaste desde el iPhone; la distancia y el desnivel salen de la ruta. Tienes mapa en el reloj, avisos antes de cada subida importante, al coronar y en la última subida, y tus propios mensajes en puntos de la ruta. Se combina con Darlo todo o con una zona de pulso, nunca con un tiempo. La puedes borrar del reloj: el iPhone la conserva.</p>
         <p class="en">Pick one of the routes you sent from the iPhone; distance and elevation gain come from the route. You get a map on the watch, alerts before each big climb, at the top and on the last climb, and your own messages at points along the route. It combines with All out or a heart rate zone, never with a time. You can delete it from the watch: the iPhone keeps it.</p></div>
@@ -454,7 +457,8 @@ body.lang-es .en{display:none!important}
           <button data-g="allout">🔥 <span class="es">Darlo todo</span><span class="en">All out</span></button>
           <button data-g="elev">⛰️ <span class="es">Desnivel +500 m</span><span class="en">Gain +500 m</span></button>
           <button data-g="time">⏱️ <span class="es">Tiempo 1:00</span><span class="en">Time 1:00</span></button>
-          <button data-g="zone">❤️ <span class="es">Zona Z2</span><span class="en">Zone Z2</span></button>
+          <button data-g="zone">❤️ <span class="es">Zona FC Z2–Z3</span><span class="en">HR zone Z2–Z3</span></button>
+          <button data-g="pzone">⚡ <span class="es">Zona potencia Z3</span><span class="en">Power zone Z3</span></button>
           <button data-g="route">🗺️ <span class="es">Ruta GPX</span><span class="en">GPX route</span></button>
         </div>
         <ul class="list" id="goalWhat" style="margin-top:16px"></ul>
@@ -589,8 +593,8 @@ body.lang-es .en{display:none!important}
         <p class="es">Para competir a una distancia. Parte con control y, cuando tu reserva lo permite, te pide apretar. En los últimos minutos no te pedirá aflojar por pequeñas pérdidas de eficiencia: te recuerda la técnica y te empuja a la meta.</p>
         <p class="en">For racing a set distance. It starts controlled and, when your reserve allows, asks you to push. In the final minutes it won't ask you to ease off for small efficiency losses: it reminds you of your form and pushes you to the finish.</p></div>
       <div class="card"><span class="tag t-r"><span class="es">Zona de pulso</span><span class="en">Heart rate zone</span></span>
-        <p class="es">Eliges una zona (por ejemplo Z2) y el coach te avisa solo si te quedas fuera de ella, sin perseguir el pulso de golpe.</p>
-        <p class="en">You pick a zone (for example Z2) and the coach only speaks up if you stay outside it, without chasing your heart rate abruptly.</p></div>
+        <p class="es">Eliges una zona o dos seguidas (por ejemplo Z2–Z3) de pulso o de potencia, y el coach te avisa solo si te quedas fuera, sin subir de golpe.</p>
+        <p class="en">You pick one zone or two next to each other (for example Z2–Z3), for heart rate or power, and the coach only speaks up if you stay outside it, without jumping up abruptly.</p></div>
       <div class="card"><span class="tag t-c"><span class="es">Pista</span><span class="en">Track</span></span>
         <p class="es">Marcas cada tramo con un toque y, al terminarlo, ves su resumen en el reloj: ideal para series. <a href="#pista">Ver el modo Pista paso a paso</a>.</p>
         <p class="en">Mark each rep with a tap and see its summary on the watch when you finish it: ideal for intervals. <a href="#pista">See Track mode step by step</a>.</p></div>
@@ -699,8 +703,8 @@ body.lang-es .en{display:none!important}
     <p class="sub en">When you finish, the run arrives on the iPhone on its own, with all its second-by-second data.</p>
     <div class="grid g3">
       <div class="card"><h3><span class="es">📊 Detalle completo</span><span class="en">📊 Full detail</span></h3>
-        <p class="es">Mapa, perfil de elevación, ritmo, potencia, pulso y forma de correr; tiempos en subida y bajada, VAM, zonas de pulso, clima y batería.</p>
-        <p class="en">Map, elevation profile, pace, power, heart rate and running form; time climbing and descending, VAM, heart rate zones, weather and battery.</p></div>
+        <p class="es">Mapa, perfil de elevación, ritmo, potencia, pulso y forma de correr; tiempos en subida y bajada, VAM, altura máxima y mínima, zonas y perfil de pulso, potencia normalizada, clima y batería por hora. El <b>ritmo y la velocidad medios son en movimiento</b>, como en Strava: no cuentan las pausas ni las detenciones de 10 s o más (un semáforo, por ejemplo); ese tiempo aparece aparte como <b>tiempo de pausa</b>.</p>
+        <p class="en">Map, elevation profile, pace, power, heart rate and running form; time climbing and descending, VAM, maximum and minimum altitude, heart rate zones and profile, normalized power, weather and battery per hour. <b>Average pace and speed are moving values</b>, as on Strava: pauses and stops of 10 s or more (a traffic light, for example) don't count; that time shows up separately as <b>paused time</b>.</p></div>
       <div class="card"><h3><span class="es">✂️ Tramos</span><span class="en">✂️ Sections</span></h3>
         <p class="es">Seleccionas una parte del perfil y se crea un segmento con su distancia, tiempo, ritmo, pulso, potencia e <b>inclinación media</b>. Ideal para comparar dos subidas.</p>
         <p class="en">Select part of the profile and a segment is created with its distance, time, pace, heart rate, power and <b>average grade</b>. Perfect for comparing two climbs.</p></div>
@@ -818,8 +822,8 @@ body.lang-es .en{display:none!important}
         <p class="es">Eliges las tres métricas principales para cuatro pantallas: llano, subida, bajada y pista, con los mismos colores que verás en el reloj. Además de potencia, ritmo, pulso y compañía, hay <b>GAP</b>, <b>tiempo del segmento</b> y <b>distancia del segmento</b> (vuelven a 0 cada vez que marcas un segmento). Y si no te gusta el perfil de elevación en trail, lo ocultas.</p>
         <p class="en">Choose the three main metrics for four screens: flat, climb, descent and track, in the same colors you'll see on the watch. Besides power, pace, heart rate and the rest, there's <b>GAP</b>, <b>segment time</b> and <b>segment distance</b> (they reset to 0 each time you mark a segment). And if you don't like the elevation profile on trails, hide it.</p></div>
       <div class="card"><h3><span class="es">❤️ Tu fisiología</span><span class="en">❤️ Your physiology</span></h3>
-        <p class="es">FC máxima, peso y potencia crítica de Stryd, para zonas y cálculos más precisos.</p>
-        <p class="en">Maximum heart rate, weight and Stryd critical power, for more accurate zones and calculations.</p></div>
+        <p class="es">FC máxima, peso y potencia crítica de Stryd, para zonas y cálculos más precisos (si RaceCoach aún no calcula tu CP, las zonas de potencia usan el de Stryd).</p>
+        <p class="en">Maximum heart rate, weight and Stryd critical power, for more accurate zones and calculations (until RaceCoach estimates your CP, power zones use the Stryd one).</p></div>
       <div class="card"><h3><span class="es">🗺️ Rutas</span><span class="en">🗺️ Routes</span></h3>
         <p class="es">Importa GPX, envíalas al reloj con su relieve y agrega mensajes propios en puntos de la ruta (precaución, información o ánimo).</p>
         <p class="en">Import GPX files, send them to the watch with their terrain, and add your own messages at points along the route (caution, info or encouragement).</p></div>
@@ -992,7 +996,7 @@ body.lang-es .en{display:none!important}
     const vam = Math.round(speed * g * 3600);
     const hr = Math.round(140 + Math.max(0, cost(g) - 3.6) * 6 + (300 - Math.min(pace,300)) / 6);
     const M = {
-      power:[watts,'W',L('POTENCIA','POWER'),'var(--orange)'], pace:[fmtPace(pace),'',L('RITMO','PACE'),'var(--cyan)'],
+      power:[watts,'W',L('POTENCIA','POWER'),'var(--yellow)'], pace:[fmtPace(pace),'',L('RITMO','PACE'),'var(--cyan)'],
       gap:[fmtPace(gap),'','GAP','var(--cyan)'], hr:[hr,'',L('FC','HR'),'var(--red)'],
       vamUp:[Math.max(vam,0),'','VAM+','var(--green)'], vamDown:[Math.max(-vam,0),'','VAM−','var(--green)'],
       speed:[(speed*3.6).toFixed(1),'',L('VELOCIDAD','SPEED'),'var(--cyan)'], cad:[Math.round(176 + (g < 0 ? 6 : 0) - (g > .08 ? 8 : 0)),'',L('CADENCIA','CADENCE'),'var(--white)']
@@ -1077,8 +1081,8 @@ body.lang-es .en{display:none!important}
   const HAP = {strong:['📳 Vibración fuerte','📳 Strong vibration'], up:['⬆️ Vibración hacia arriba','⬆️ Rising vibration'], soft:['· Vibración suave','· Gentle tap']};
   // Métricas por defecto de cada pantalla: llano, subida y bajada.
   const DASH = {
-    flat: [['238','var(--orange)',['POTENCIA','POWER']], ['4:52','var(--cyan)',['RITMO','PACE']], ['156','var(--red)',['FC','HR']]],
-    up:   [['268','var(--orange)',['POTENCIA','POWER']], ['820','var(--green)',['VAM+','VAM+']], ['8:45','var(--cyan)',['RITMO','PACE']]],
+    flat: [['238','var(--yellow)',['POTENCIA','POWER']], ['4:52','var(--cyan)',['RITMO','PACE']], ['156','var(--red)',['FC','HR']]],
+    up:   [['268','var(--yellow)',['POTENCIA','POWER']], ['820','var(--green)',['VAM+','VAM+']], ['8:45','var(--cyan)',['RITMO','PACE']]],
     down: [['14.2','var(--cyan)',['VELOCIDAD','SPEED']], ['940','var(--green)',['VAM−','VAM−']], ['182','#ffffff',['CADENCIA','CADENCE']]]
   };
   function dashHTML(head, color, screen){
@@ -1124,12 +1128,12 @@ body.lang-es .en{display:none!important}
   renders.push(updateAlert);
 
   // ---------- Simulador de objetivos (mismas reglas que el reloj) ----------
-  const gs = {track:false, dist:false, allout:false, elev:false, time:false, zone:false, route:false};
+  const gs = {track:false, dist:false, allout:false, elev:false, time:false, zone:false, pzone:false, route:false};
   function enforceGoal(){
     if (gs.track) { Object.keys(gs).forEach(k => { if (k !== 'track') gs[k] = false; }); return; }
     if (gs.route) gs.time = false;
     if (gs.allout && !(gs.dist || gs.route)) gs.allout = false;
-    if (gs.allout) { gs.time = false; gs.zone = false; }
+    if (gs.allout) { gs.time = false; gs.zone = false; gs.pzone = false; }
   }
   function goalLocked(k){
     if (k === 'track') return false;
@@ -1138,7 +1142,7 @@ body.lang-es .en{display:none!important}
       case 'dist': case 'elev': return gs.route;
       case 'allout': return !(gs.dist || gs.route);
       case 'time': return gs.route || gs.allout;
-      case 'zone': return gs.allout;
+      case 'zone': case 'pzone': return gs.allout;
       case 'route': return gs.allout && !gs.route;
     }
     return false;
@@ -1147,7 +1151,7 @@ body.lang-es .en{display:none!important}
     document.querySelectorAll('#segGoal button').forEach(b => {
       const k = b.dataset.g; b.classList.toggle('on', gs[k]); b.disabled = goalLocked(k);
     });
-    const extras = [gs.time ? '1:00' : null, gs.zone ? 'Z2' : null].filter(Boolean);
+    const extras = [gs.time ? '1:00' : null, gs.zone ? L('FC Z2–Z3', 'HR Z2–Z3') : null, gs.pzone ? L('Pot. Z3', 'Pwr Z3') : null].filter(Boolean);
     let sum;
     if (gs.track) sum = L('Pista', 'Track');
     else if (gs.route) sum = ['Cerro Manquehue' + (gs.allout ? L(' + Darlo todo', ' + All out') : '')].concat(extras).join(' · ');
@@ -1160,20 +1164,22 @@ body.lang-es .en{display:none!important}
     const w = [];
     if (gs.track) w.push(L('<b>Pista:</b> los demás objetivos se apagan. Cada vez que marcas un tramo, se cierra, se redondea a 100 m y la actividad se pausa con su resumen.', '<b>Track:</b> every other goal switches off. Each time you mark a rep, it closes, is rounded to 100 m and the activity pauses with its summary.'));
     else {
-      if (!gs.dist && !gs.route && !gs.elev && !gs.time && !gs.zone) w.push(L('<b>Carrera libre:</b> el coach vigila tu pulso, tu forma de correr y tu rendimiento, y te da consejos de terreno.', '<b>Free run:</b> the coach watches your heart rate, running form and performance, and gives you terrain tips.'));
+      if (!gs.dist && !gs.route && !gs.elev && !gs.time && !gs.zone && !gs.pzone) w.push(L('<b>Carrera libre:</b> el coach vigila tu pulso, tu forma de correr y tu rendimiento, y te da consejos de terreno.', '<b>Free run:</b> the coach watches your heart rate, running form and performance, and gives you terrain tips.'));
       if (gs.route) w.push(L('<b>Ruta (21 km, +850 m):</b> distancia y desnivel salen de la ruta. Mapa en el reloj, avisos de subidas, cima y última subida, y tus mensajes en la ruta.', '<b>Route (21 km, +850 m):</b> distance and gain come from the route. Map on the watch, alerts for climbs, the top and the last climb, and your messages along the route.'));
       if (gs.dist) w.push(L('<b>Distancia:</b> el coach sabe cuánto falta y adapta los consejos del final.', '<b>Distance:</b> the coach knows how far is left and adapts its advice near the end.'));
       if (gs.elev || gs.route) w.push(L('<b>Trail</b> (300 m o más de desnivel): el coach pide más evidencia antes de hablar de tu técnica y ves el perfil detrás de las métricas.', '<b>Trail</b> (300 m or more of gain): the coach asks for more evidence before commenting on your form, and you see the profile behind your metrics.'));
       if (gs.allout) w.push(L('<b>Darlo todo:</b> parte con control, te pide apretar cuando la reserva lo permite y al final te empuja a la meta. En los últimos 10 minutos no te pide aflojar por pequeñas pérdidas de eficiencia.', '<b>All out:</b> it starts controlled, asks you to push when your reserve allows and drives you to the finish. In the last 10 minutes it won\'t ask you to ease off for small efficiency losses.'));
       if (gs.time) w.push(L('<b>Tiempo:</b> queda como meta de la sesión y el análisis con IA lo toma en cuenta.', '<b>Time:</b> saved as the session target, and the AI analysis takes it into account.'));
-      if (gs.zone) w.push(L('<b>Zona Z2:</b> al partir te dice el rango; avisa sólo si sigues fuera de la zona más de un minuto, con 4 minutos entre avisos. La pantalla muestra tu pulso.', '<b>Zone Z2:</b> at the start it tells you the range; it only alerts you if you stay outside the zone for more than a minute, with 4 minutes between alerts. The screen shows your heart rate.'));
+      if (gs.zone) w.push(L('<b>Zona FC Z2–Z3:</b> al partir te dice el rango; avisa sólo si sigues bajo Z2 o sobre Z3 más de un minuto, con 4 minutos entre avisos. La pantalla muestra tu pulso.', '<b>HR zone Z2–Z3:</b> at the start it tells you the range; it only alerts you if you stay below Z2 or above Z3 for more than a minute, with 4 minutes between alerts. The screen shows your heart rate.'));
+      if (gs.pzone) w.push(L('<b>Zona potencia Z3 (90–100 % del CP):</b> compara tu potencia promedio de 20 s; avisa sólo si sigues fuera más de un minuto. La pantalla muestra la potencia al centro.', '<b>Power zone Z3 (90–100% of CP):</b> it compares your 20-second average power; it only alerts you if you stay outside for more than a minute. The screen shows power in the center.'));
     }
     document.getElementById('goalWhat').innerHTML = w.map(x => `<li>${x}</li>`).join('');
     const locks = [];
     if (gs.track) locks.push(L('Pista bloquea todo lo demás.', 'Track locks everything else.'));
     else {
       if (gs.route) locks.push(L('Con ruta, distancia y desnivel vienen de la ruta y no se fija un tiempo.', 'With a route, distance and gain come from the route and no time can be set.'));
-      if (gs.allout) locks.push(L('Darlo todo bloquea tiempo y zona de pulso' + (gs.route ? '.' : ', y elegir una ruta.'), 'All out locks time and heart rate zone' + (gs.route ? '.' : ', and picking a route.')));
+      if (gs.allout) locks.push(L('Darlo todo bloquea tiempo y zonas' + (gs.route ? '.' : ', y elegir una ruta.'), 'All out locks time and zones' + (gs.route ? '.' : ', and picking a route.')));
+      if (gs.zone || gs.pzone) locks.push(L('Zona FC y zona potencia no se combinan.', 'HR zone and power zone can\'t be combined.'));
       if (!gs.dist && !gs.route) locks.push(L('Darlo todo necesita una distancia o una ruta.', 'All out needs a distance or a route.'));
     }
     document.getElementById('goalLock').textContent = locks.join(' ');
@@ -1182,6 +1188,8 @@ body.lang-es .en{display:none!important}
     const k = b.dataset.g;
     if (goalLocked(k)) return;
     gs[k] = !gs[k];
+    if (k === 'zone' && gs.zone) gs.pzone = false;
+    if (k === 'pzone' && gs.pzone) gs.zone = false;
     if (k === 'route') { gs.dist = false; gs.elev = false; gs.allout = false; }
     if (k === 'dist' && !gs.dist && !gs.route) gs.allout = false;
     enforceGoal(); updateGoal();
