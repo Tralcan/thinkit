@@ -10,7 +10,7 @@
     <meta name="title"
         content="ThinkIT | Partner Tecnológico para PYMEs en Chile - Estrategia TI y Transformación Digital">
     <meta name="description"
-        content="Asesoría tecnológica estratégica para PYMEs en Chile. Más de 20 años de experiencia en estrategia TI, ciberseguridad, BI, automatización y transformación digital. Planes desde $240.000 + IVA.">
+        content="Asesoría tecnológica y desarrollo de soluciones a medida para PYMEs en Chile: aplicaciones web y móviles, automatización e inteligencia artificial.">
     <meta name="keywords"
         content="asesoría tecnológica, consultoría TI, transformación digital, ciberseguridad, business intelligence, automatización, estrategia digital, CTO externo, gerencia TI, PYME Chile">
     <meta name="author" content="ThinkIT">
@@ -18,6 +18,22 @@
     <meta name="language" content="Spanish">
     <meta name="geo.region" content="CL-RM">
     <meta name="geo.placename" content="Santiago">
+    <link rel="canonical" href="https://thinkit.cl/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://thinkit.cl/">
+    <meta property="og:title" content="ThinkIT | Partner Tecnológico para PYMEs en Chile">
+    <meta property="og:description" content="Asesoría tecnológica y desarrollo de soluciones a medida: aplicaciones web y móviles, automatización e inteligencia artificial.">
+    <meta property="og:locale" content="es_CL">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "@id": "https://thinkit.cl/#organization",
+      "name": "ThinkIT",
+      "url": "https://thinkit.cl/",
+      "sameAs": ["https://www.linkedin.com/company/thinkit-spa/"]
+    }
+    </script>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -394,6 +410,19 @@
             transform: scale(1.1);
         }
 
+        .client-name {
+            color: #fff;
+            font-family: 'Outfit', sans-serif;
+            font-weight: 600;
+            text-align: center;
+            line-height: 1.3;
+        }
+
+        .client-name small {
+            display: block;
+            font-weight: 400;
+        }
+
         /* --- Developments --- */
         .devs-grid {
             display: grid;
@@ -625,8 +654,7 @@
                     <img src="Thinkit.png" alt="ThinkIT Logo">
                 </div>
                 <h1>Transformación Digital <br> Inteligente</h1>
-                <p>Potenciamos el crecimiento de tu PYME con asesoría tecnológica estratégica y soluciones basadas en IA
-                    de alto impacto.</p>
+                <p>Impulsamos tu empresa con asesoría tecnológica y soluciones a medida: desde aplicaciones web y móviles hasta automatizaciones y herramientas inteligentes para desafíos específicos.</p>
                 <div style="display: flex; gap: 1rem; justify-content: center;">
                     <a href="#contacto" class="btn btn-primary">Comienza tu Evolución</a>
                     <button id="openModalHero" class="btn"
@@ -641,7 +669,7 @@
             <div class="container">
                 <div class="section-header reveal">
                     <h2>Nuestros Servicios</h2>
-                    <p style="color: var(--text-dim);">Entregamos visión experta para decisiones tecnológicas críticas.
+                    <p style="color: var(--text-dim);">Combinamos visión estratégica y desarrollo tecnológico para convertir desafíos de negocio en soluciones concretas.
                     </p>
                 </div>
                 <div class="services-grid">
@@ -692,11 +720,11 @@
                     </article>
                     <article class="card reveal">
                         <i data-lucide="layers"></i>
-                        <h3>Apps Inteligentes</h3>
+                        <h3>Desarrollo y soluciones a medida</h3>
                         <ul>
-                            <li>IA para decisiones</li>
-                            <li>Diseño Multiplataforma</li>
-                            <li>Foco en Usabilidad</li>
+                            <li>Aplicaciones web y móviles</li>
+                            <li>Herramientas y automatizaciones para procesos específicos</li>
+                            <li>Soluciones inteligentes y skills especializados con IA</li>
                         </ul>
                     </article>
                 </div>
@@ -716,6 +744,7 @@
                     <img src="clientes/sfc.png" alt="SFC" class="client-logo">
                     <img src="clientes/acuiferos.png" alt="Acuiferos" class="client-logo">
                     <img src="clientes/opturion.png" alt="Opturion" class="client-logo">
+                    <span class="client-name">FEN<small>Universidad de Chile</small></span>
                 </div>
             </div>
         </section>
@@ -725,9 +754,21 @@
             <div class="container">
                 <div class="section-header reveal">
                     <h2>Desarrollos de Innovación</h2>
-                    <p>Soluciones disruptivas creadas por nuestro equipo.</p>
+                    <p>Creamos tecnología adaptada a cada desafío: desde aplicaciones hasta herramientas especializadas, como soluciones para apoyar la cubicación de planos eléctricos. Explora algunos desarrollos de nuestro equipo.</p>
                 </div>
                 <div class="devs-grid">
+                    <article class="dev-card reveal">
+                        <h3>Cubicación de planos eléctricos</h3>
+                        <p style="color: var(--text-dim);">Skill especializado en desarrollo para apoyar la cubicación de planos eléctricos destinados a montajes.</p>
+                    </article>
+                    <article class="dev-card reveal">
+                        <h3>Finanzas personales por WhatsApp</h3>
+                        <p style="color: var(--text-dim);">Sistema de inteligencia artificial con recuperación de información (RAG) para finanzas personales, desarrollado para la FEN de la Universidad de Chile y accesible vía WhatsApp.</p>
+                    </article>
+                    <article class="dev-card reveal">
+                        <h3>Asistente legal especializado</h3>
+                        <p style="color: var(--text-dim);">Sistema RAG para abogados, diseñado para consultar información y resolver dudas sobre leyes específicas.</p>
+                    </article>
                     <article class="dev-card reveal">
                         <h3>TripMaster</h3>
                         <p style="color: var(--text-dim);">Planificador de viajes inteligente potenciado por IA
